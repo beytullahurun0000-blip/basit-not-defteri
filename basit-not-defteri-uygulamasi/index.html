@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CLI-Style Notlar</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="terminal">
+    <header class="term-header">
+      <div class="logo">▶ NotTerminal</div>
+      <div class="controls">
+        <button id="clearStorage" title="Tüm notları sil (kalıcı)">CLEAR ALL</button>
+      </div>
+    </header>
+
+    <section class="output" id="output" aria-live="polite">
+      <!-- Notlar buraya eklenecek -->
+    </section>
+
+    <form id="cmdForm" class="cmd-form" autocomplete="off">
+      <label for="cmdInput" class="visually-hidden">Komut gir</label>
+      <span class="prompt">user@not:~$</span>
+      <input id="cmdInput" type="text" placeholder="not ekle / listele / sil <id> — örn: Merhaba dünya" />
+      <button type="submit" title="Gönder">→</button>
+    </form>
+
+    <footer class="help">
+      Komutlar: <strong>ekle &lt;not metni&gt;</strong> | <strong>listele</strong> | <strong>sil &lt;id&gt;</strong>
+      — veya tek satırda doğrudan not yazıp Enter (varsayılan: ekle).
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
